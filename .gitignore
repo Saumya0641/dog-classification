@@ -1,0 +1,32 @@
+
+# Virtual environments
+.venv/
+vit_classifier/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset and images
+Dataset/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+
+# Training outputs
+runs/
+outputs/
+checkpoints/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+streamlit>=1.40
+transformers
+torch
+pillow
+numpy
+ultralytics

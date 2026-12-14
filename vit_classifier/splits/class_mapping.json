@@ -1,0 +1,36 @@
+{
+    "label2id": {
+        "n02086240-Shih-Tzu": 0,
+        "n02093256-Staffordshire_bullterrier": 1,
+        "n02099267-flat-coated_retriever": 2,
+        "n02099429-curly-coated_retriever": 3,
+        "n02099601-golden_retriever": 4,
+        "n02099712-Labrador_retriever": 5,
+        "n02100236-German_short-haired_pointer": 6,
+        "n02106550-Rottweiler": 7,
+        "n02106662-German_shepherd": 8,
+        "n02107142-Doberman": 9,
+        "n02108422-bull_mastiff": 10,
+        "n02108915-French_bulldog": 11,
+        "n02110185-Siberian_husky": 12,
+        "n02110958-pug": 13,
+        "n02112018-Pomeranian": 14
+    },
+    "id2label": {
+        "0": "n02086240-Shih-Tzu",
+        "1": "n02093256-Staffordshire_bullterrier",
+        "2": "n02099267-flat-coated_retriever",
+        "3": "n02099429-curly-coated_retriever",
+        "4": "n02099601-golden_retriever",
+        "5": "n02099712-Labrador_retriever",
+        "6": "n02100236-German_short-haired_pointer",
+        "7": "n02106550-Rottweiler",
+        "8": "n02106662-German_shepherd",
+        "9": "n02107142-Doberman",
+        "10": "n02108422-bull_mastiff",
+        "11": "n02108915-French_bulldog",
+        "12": "n02110185-Siberian_husky",
+        "13": "n02110958-pug",
+        "14": "n02112018-Pomeranian"
+    }
+}

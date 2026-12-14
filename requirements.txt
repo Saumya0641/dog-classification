@@ -1,0 +1,8 @@
+ultralytics
+icrawler
+kagglehub
+torchvision
+Pillow
+PyYAML
+pandas
+matplotlib
